@@ -107,8 +107,8 @@ AWS credentials (if storing files in AWS S3)
 
 2️⃣ Clone the Repository
 ```
-git clone https://github.com/Neneanuj/BigData_Labs.git
-cd BigData_Labs
+git clone 
+
 ```
 
 3️⃣ Create a Virtual Environment
@@ -169,5 +169,4 @@ This project uses:
 
 ---
 
-## **📞 Contact**
-For questions, reach out via Big Data Course or open an issue on GitHub.
+
